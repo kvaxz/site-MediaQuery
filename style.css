@@ -2,3 +2,142 @@
     margin: 0;
     padding: 0;
 }
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #F9BF03;
+}
+
+main{
+    flex: 3;
+    background-image: url("img/hamburguer-main.jpg");
+    background-size: cover;
+    height: 100vh;
+    margin: 1%;
+    border-radius: 55px;
+    
+}
+
+main h1{
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    padding-top: 15%;
+    padding-left: 10%;
+    font-size: 350%;
+    color: #F9BF03;
+}
+
+main h2{
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    padding-top: 1%;
+    padding-left: 45%;
+    font-size: 200%;
+    color: #D62300;
+}
+
+aside{
+    display: flex;
+    flex-direction: row;
+
+    flex: 1;
+    height: auto;
+    margin: 1%;
+
+    position: sticky;
+    top: 3%;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    background-color: #F9BF03;
+
+    padding-left: 4%;
+    padding-right: 4%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+
+.menu a{
+    color: black;
+    text-decoration: none;
+}
+
+.botao-menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #D62300;
+    width: 7vw;
+    height: 5vh;
+
+    border-radius: 15px;
+    box-shadow: 1px 3px 7px black;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    list-style: none;
+
+    background-color: #F9BF03;
+
+    gap: 12%;
+    padding: 1%;
+}
+
+.botao-menu:hover{
+    transition: 0.3s;
+    transform: scale(1.1);
+}
+
+.promo-aside-vertical{
+    width: 100%;
+    height: auto;
+    border-radius: 55px;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    background-color: #D62300;
+}
+
+.logo-ranulfo-header{
+    width: 5vw;
+    height: 10vh;
+    padding: 0.3%;
+}
+
+.logo-ranulfo-footer{
+    max-width: 15vw;
+    max-height: 15vh;
+}
+
+.contato-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contato{
+    font-size: 120%;
+}
